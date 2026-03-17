@@ -1,0 +1,116 @@
+QMainWindow, QWidget {
+    background-color: #0D0D0D;
+    color: #00F2FF;
+    font-family: "Cascadia Code", "JetBrains Mono", "Courier New", monospace;
+    font-size: 10pt;
+}
+
+QLabel, QCheckBox, QGroupBox {
+    color: #00F2FF;
+    font-weight: bold;
+}
+
+QGroupBox {
+    border: 1px solid #00F2FF;
+    border-radius: 4px;
+    margin-top: 10px;
+    padding-top: 14px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 4px;
+}
+
+QPushButton {
+    background-color: rgba(0, 242, 255, 0.1);
+    border: 1px solid #00F2FF;
+    color: #00F2FF;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+QPushButton:hover {
+    background-color: rgba(0, 242, 255, 0.25);
+    border-color: #39FF14;
+    color: #39FF14;
+}
+
+QPushButton:disabled {
+    background-color: #161616;
+    border-color: #333;
+    color: #666;
+}
+
+QLineEdit, QComboBox, QDoubleSpinBox, QPlainTextEdit {
+    background-color: #050505;
+    border: 1px solid #00F2FF;
+    color: #39FF14;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+QLineEdit:focus, QComboBox:focus, QDoubleSpinBox:focus, QPlainTextEdit:focus {
+    border-color: #39FF14;
+}
+
+QPlainTextEdit {
+    selection-background-color: rgba(0, 242, 255, 0.25);
+}
+
+QTableWidget {
+    background-color: #050505;
+    border: 1px solid #00F2FF;
+    gridline-color: #333;
+    color: #00F2FF;
+    selection-background-color: rgba(0, 242, 255, 0.2);
+    selection-color: #39FF14;
+}
+
+QHeaderView::section {
+    background-color: #111;
+    color: #00F2FF;
+    border: 1px solid #333;
+    padding: 4px;
+    font-weight: bold;
+}
+
+QTabWidget::pane {
+    border: 1px solid #00F2FF;
+    background-color: rgba(13, 13, 13, 0.8);
+}
+
+QTabBar::tab {
+    background-color: #111;
+    color: #007777;
+    border: 1px solid #333;
+    padding: 8px 12px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: rgba(0, 242, 255, 0.15);
+    color: #00F2FF;
+    border-bottom: 2px solid #00F2FF;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: #111;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #00F2FF;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QSplitter::handle {
+    background-color: #333;
+}
